@@ -47,7 +47,7 @@ O cliente Steam fornecido no pacote é um componente separado, com seus próprio
 
 ## Identificação dos binários
 
-- App: `c717c33da91a03838008e2d074bef87cd2c212e8e0fad8ff591763dd638c4099`.
+- App: `a952ff29b1aab0f68697a95b0ca937e5edd966e4232b95ac3c9b46c5787a92f0`.
 - Auxiliar de reabertura: `9df10bcc509865802d39ed2079d1606156c929aa61991c8308fb098d1aba362b`.
 - Auxiliar de aviso: `bd05722c7d71ca4d11cce708ef0f06018c0a8d5ed86aa6fe1a46d35d4fe69210`.
 - Manifesto do kit07: `3940f312c87eacc50766f38dd87a5651d94661c29ad492e1529b517840b004fa`.
