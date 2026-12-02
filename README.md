@@ -25,7 +25,7 @@ Base testada: PS5 Fat, firmware 13.60, com jailbreak ativo, ShadowMountPlus e ca
 
 Não há garantia de compatibilidade com todos os jogos. DRM, anti-cheat, áudio, desempenho e estabilidade variam. Esta entrega ainda precisa da aceitação de uma instalação limpa completa em outro console.
 
-A primeira release deste canal usa **0.8.0**, o mesmo número da base anterior. Ela precisa ser instalada conforme o guia; não será oferecida como versão maior a uma instalação antiga também numerada 0.8.0. Versões seguintes usarão este repositório como canal de atualização.
+A versão **0.8.1** está disponível para instalações Mayvin 0.8.0 que já usam este canal. Abra o app com internet para consultar a versão e use Configurações > Atualizações para instalar. Para a primeira instalação, siga o guia da release.
 
 ## Apoie o desenvolvimento
 
