@@ -16,7 +16,7 @@ cmake --build --preset linux-host
 ctest --preset linux-host --output-on-failure
 ```
 
-A entrega passou pelos 37 testes Linux. O preset Linux cobre o backend; a UI macOS usa o preset próprio da base. Testes e build não substituem aceitação no PS5.
+A entrega passou pelos 39 testes Linux. O preset Linux cobre o backend; a UI macOS usa o preset próprio da base. Testes e build não substituem aceitação no PS5.
 
 O pacote PS5 foi gerado com LLVM 18.1.8 extraído de apt.llvm.org, SDK de payload v0.43 e as bibliotecas cujos hashes constam no lock. O auxiliar de reabertura próprio também deve ser compilado com esse ambiente: outra distribuição do LLVM pode produzir bytes diferentes, e o empacotamento recusa um auxiliar com hash diferente do pin. Não atualize o pin só para contornar a recusa.
 
@@ -43,13 +43,12 @@ O script compila `tools/update-notify/main.c` e `tools/self-update-relaunch/main
 
 O cliente Steam fornecido no pacote é um componente separado, com seus próprios termos; não contém conta ou jogos. A fábrica preservada tem SHA256 `1f6222279649c6ce91d3d5313ef4758f12268b39fd1fb97fa9a1fd0f6a047201`.
 
-`kit/home/build-module.sh`, `pwserverlink.c`, `profile-guard.h` e `home-steam.h` são as fontes/receita do módulo Home. A receita referencia os artefatos da compilação Wine/Prospero Win correspondente; ajuste as raízes locais, mantendo as revisões do manifesto. `build-kit05.py --revision 6` descreve a derivação do kit06 a partir do kit04 já qualificado, alterando apenas o módulo e os inventários. Não é uma receita de bootstrap do Wine inteiro. As fontes/revisões de Wine, Mesa e demais componentes são identificadas no manifesto do kit e nas licenças.
+`kit/home/build-module.sh`, `pwserverlink.c`, `profile-guard.h` e `home-steam.h` são as fontes/receita do módulo Home. A receita referencia os artefatos da compilação Wine/Prospero Win correspondente; ajuste as raízes locais, mantendo as revisões do manifesto. `build-kit05.py --revision 7` descreve a derivação do kit07 a partir do kit04 já qualificado, alterando apenas o módulo e os inventários. Não é uma receita de bootstrap do Wine inteiro. As fontes/revisões de Wine, Mesa e demais componentes são identificadas no manifesto do kit e nas licenças.
 
 ## Identificação dos binários
 
-- App: `bbacfb6ce2fad9c13494b0ecfb78fb23efa9f09c943bf62a0be0f1454f22ba6e`.
+- App: `c717c33da91a03838008e2d074bef87cd2c212e8e0fad8ff591763dd638c4099`.
 - Auxiliar de reabertura: `9df10bcc509865802d39ed2079d1606156c929aa61991c8308fb098d1aba362b`.
 - Auxiliar de aviso: `bd05722c7d71ca4d11cce708ef0f06018c0a8d5ed86aa6fe1a46d35d4fe69210`.
-- Manifesto do kit06: `6d785fb2446373743ba6d889034f53f7052b753c4bef47376b5bd1f39a215daa`.
-- Módulo Home: `446c91e90c6b20863daf1941ec728060cc07884d32de31607f1412156f25eaa5`.
-
+- Manifesto do kit07: `3940f312c87eacc50766f38dd87a5651d94661c29ad492e1529b517840b004fa`.
+- Módulo Home: `815f6bb73bd7db2809a5172431913f3c2e375ff42f700b551acc77b04d040ccc`.
